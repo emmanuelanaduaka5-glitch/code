@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>lobnoppy-start your day</title>
+<style>
+:root {
+    color-scheme: light;
+    --page: #faf9df;
+    --surface: #fff;
+    --surface-2: #f7f8f7;
+    --ink: #202a26;
+    --muted: #77827d;
+    --line: #e4e9e6;
+    --green: #fffc00;
+    --green-dark: #161616;
+    --green-soft: #fffdb3;
+    --canvas: #fffef3;
+    --incoming: #fff;
+    --outgoing: #fffc00;
+    --danger: #c34242;
+    --shadow: 0 14px 44px rgba(26, 41, 34, .12);
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html, body{ width: 110%; height: 100%; margin: 0; }
+    body { display: grid ; place-items: center; padding: 16px; background: var(--page); color: var(--ink); -webkit-font-smoothing: antialiased; }
+    button, input, select, textarea { font: inherit; }
+    button {color: inherit; }
+    button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {outline: 3px solid rgba(153, 119, 14, .34); outline-offset: 2px; }
+    [hidden] {display: none !important; }
+     
+    .app {
+        --surface: #fff;
+        --surface-2: #f7f8f7;
+        --ink: #202a26;
+        --muted:#77827d;
+        --line:#e4e9e6;
+        --green:#fffc00;
+        --green-dark:#161616;
+        --green-soft:#fffdb3;
+        --canvas:#fffef3;
+        --incoming:#fff
+        var(--outgoing) 
+        display: grid;
+        grid-template-columns: 352px minmax(0, 1fr);
+        position:relative;
+        isolation:isolate;
+        width: min(1400px, 100%);
+        height: min(900px, calc(100dvh - 32px));
+        min-height:540px;
+        overflow:hidden;
+        border: 1px solid #dde3df;
+        border-radius: 12px;
+        background: var(--surface);
+        box-shadow: var(--ink);
+    }
+
+    .app[data-theme="dark"] {
+        color-scheme: dark;
+        --surface: #1d2522;
+        --surface-2: #252e2a;
+        --ink:#ecf1ee;
+        --muted: #a0aaa5;
+        --line: #39433e;
+        --green: #fffc00;
+        --green-dark: #fffc00;
+        --green-soft: #3d3c18;
+        --canvas: #222217;
+        --incoming: #29332e;
+        --outgoing: #4a4717;
+        --page: #151b18;
+    }
+    .icon {width: 20px; height: 20px; flex: 00 auto; fill: none; stroke: currentcolor; stroke-width: 1.8; stroke-linecap: round; stroke-linecap:round; stroke-linejoin:round;}
+    .sidebar { display: flex; min-width: 0; min-height:0; flex-direction:column; border-right: 1px solid var(--line); background: var(--surface); }
+    .sidebar-header {display:flex; min-width:}
